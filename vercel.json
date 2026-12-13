@@ -28,5 +28,20 @@
       "source": "/politika.html",
       "destination": "https://195-208-124-142.sslip.io/politika.html"
     }
+  ],
+  "headers": [
+    {
+      "source": "/MotoKurort.apk",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/vnd.android.package-archive"
+        },
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=MotoKurort.apk"
+        }
+      ]
+    }
   ]
 }
