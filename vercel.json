@@ -1,0 +1,32 @@
+{
+  "rewrites": [
+    {
+      "source": "/app",
+      "destination": "https://195-208-124-142.sslip.io/"
+    },
+    {
+      "source": "/api/(.*)",
+      "destination": "https://195-208-124-142.sslip.io/api/$1"
+    },
+    {
+      "source": "/icon-192.png",
+      "destination": "https://195-208-124-142.sslip.io/icon-192.png"
+    },
+    {
+      "source": "/icon-512.png",
+      "destination": "https://195-208-124-142.sslip.io/icon-512.png"
+    },
+    {
+      "source": "/apple-touch-icon.png",
+      "destination": "https://195-208-124-142.sslip.io/apple-touch-icon.png"
+    },
+    {
+      "source": "/soglasie.html",
+      "destination": "https://195-208-124-142.sslip.io/soglasie.html"
+    },
+    {
+      "source": "/politika.html",
+      "destination": "https://195-208-124-142.sslip.io/politika.html"
+    }
+  ]
+}
